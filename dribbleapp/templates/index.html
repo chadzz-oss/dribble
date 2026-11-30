@@ -1,0 +1,125 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dribbble - Discover Design</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">dribbble<span>.</span></div>
+
+    <div class="nav-links">
+        <a href="#">Inspiration</a>
+        <a href="#">Find Work</a>
+        <a href="#">Learn Design</a>
+        <a href="#">Go Pro</a>
+    </div>
+
+    <div class="nav-buttons">
+        <a href="#" class="signin">Sign in</a>
+        <a href="#" class="signup">Sign up</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <span class="tag">Discover the world's top designers</span>
+
+    <h1>Explore the world's<br>
+        leading <span>designers</span>
+    </h1>
+
+    <p>Get inspired by beautiful designs and creative ideas from designers around the world.</p>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search for designs, artists, inspiration...">
+        <button>Search</button>
+    </div>
+
+    <div class="popular">
+        <strong>Popular:</strong>
+        <span>Web Design</span>
+        <span>Dashboard</span>
+        <span>Mobile App</span>
+        <span>Illustration</span>
+    </div>
+</section>
+
+<section class="gallery">
+    <div class="gallery-heading">
+        <h2>Explore inspiring designs</h2>
+        <p>Discover creative work from talented designers.</p>
+    </div>
+
+    <div class="design-grid">
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600" alt="Creative graphic design">
+            <div class="card-info">
+                <div><strong>Creative Studio</strong><small>by Alex Morgan</small></div>
+                <span>♥ 248</span>
+            </div>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=600" alt="Website design">
+            <div class="card-info">
+                <div><strong>Website Concept</strong><small>by Sarah Design</small></div>
+                <span>♥ 192</span>
+            </div>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600" alt="Brand identity">
+            <div class="card-info">
+                <div><strong>Brand Identity</strong><small>by John Creative</small></div>
+                <span>♥ 315</span>
+            </div>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600" alt="App interface">
+            <div class="card-info">
+                <div><strong>Mobile Interface</strong><small>by Emily Rose</small></div>
+                <span>♥ 176</span>
+            </div>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=600" alt="Digital artwork">
+            <div class="card-info">
+                <div><strong>Digital Artwork</strong><small>by David Lee</small></div>
+                <span>♥ 421</span>
+            </div>
+        </div>
+
+        <div class="design-card">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600" alt="Creative illustration">
+            <div class="card-info">
+                <div><strong>Creative Illustration</strong><small>by Mia Studio</small></div>
+                <span>♥ 287</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="join-section">
+    <h2>Find your next design inspiration.</h2>
+    <p>Join a creative community and explore amazing designs.</p>
+    <a href="#" class="join-button">Join Dribbble</a>
+</section>
+
+<footer>
+    <div class="footer-logo">dribbble.</div>
+    <p>Designed with creativity | Your Name | Register Number: YOUR REGISTER NUMBER</p>
+    <p>© 2026 Dribbble Clone. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
